@@ -11,7 +11,7 @@ updated_at | datetime | not null
 * index on email, unique: true
 * index on session_token, unique: true
 
-# artists
+## artists
 column name | data type | details
 ----------- | --------- | -------
 id | integer | not null, primary key
@@ -20,7 +20,7 @@ artist_picture | bytea | not null
 
 
 
-# albums
+## albums
 column name | data type | details
 ----------- | --------- | -------
 id | integer | not null, primary key
@@ -33,7 +33,7 @@ updated_at | datetime | not null
 * artist_id references artists
 * index on artist_id
 
-# songs
+## songs
 column name | data type | details
 ----------- | --------- | -------
 id | integer | not null, primary key
