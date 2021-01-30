@@ -42,5 +42,5 @@ column name | data type | details
 <code>audio</code> | bytea | not null, unique
 <code>created_at</code> | datetime | not null
 <code>updated_at</code> | datetime | not null
-* <code>album_id references </code>albums
+* <code>album_id</code> references <code>albums</code>
 * index on <code>album_id</code>
