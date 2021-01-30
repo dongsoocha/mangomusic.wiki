@@ -4,12 +4,16 @@
 **users**
 * GET /api/users - returns homepage
 * POST /api/users - sign up
+
 **session**
 * POST /api/session - log in
 * DELETE /api/session - log out
+
 **artists**
 * GET /api/artists/:id - returns artist page
+
 **albums**
 * GET /api/albums/:id - returns album page
+
 **songs** 
 * GET /api/albums/:album_id/songs/:id - returns songs page
