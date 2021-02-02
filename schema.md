@@ -16,7 +16,7 @@ column name | data type | details
 ----------- | --------- | -------
 <code>id</code> | integer | not null, primary key
 <code>description</code> | text | not null
-<code>artist_picture</code> | bytea | not null
+
 
 
 
