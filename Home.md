@@ -2,6 +2,7 @@ Welcome to the mangomusic wiki!
 
 # Mango Music Design Documents
 
+[Mango Music Live](###)
 * [MVP List](https://github.com/Chubbibanana/mangomusic/wiki/mvp-list)
 * [Schema](https://github.com/Chubbibanana/mangomusic/wiki/schema)
 * [Sample State](https://github.com/Chubbibanana/mangomusic/wiki/sample-state)
