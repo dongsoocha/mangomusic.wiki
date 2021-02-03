@@ -24,6 +24,12 @@
       }
     },
     albums: {
+      17: {
+        id: 17,
+        artistId: 65,
+        albumName: "Teenage Dream",
+        releaseDate: "August 24, 2010",
+      },
       25: {
         id: 25,
         artistId: 68,
