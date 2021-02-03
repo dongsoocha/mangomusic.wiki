@@ -15,24 +15,53 @@
       65: {
         id: 65,
         name: "Paty Kerry",
+        description: "She’s the dream girl. The free spirit. The candy-coated pin-up and the well of inner strength. She’s a little Disney, a little Betty Boop. But she’s also an avatar for the modern female pop star in a post-Madonna world—the liberated woman who kicks open doors without knocking."
       },
       68: {
         id: 68,
         name: "Lohn Jegend",
+        description: "Magnetic, passionate and disarmingly suave, John Legend’s music is a reflection of the artist himself, whose radiant charisma has lit up the ’00s entertainment landscape. Legend is the first African-American EGOT winner, netting an Emmy, GRAMMYⓇ, Oscar, and Tony award"
       }
     },
     albums: {
       25: {
         id: 25,
-        artist_id: 68,
-        album_name: "Bigger Love",
-        recording_date: "June 19, 2020",
+        artistId: 68,
+        albumName: "Bigger Love",
+        releaseDate: "June 19, 2020",
     },
     songs: {
       76: {
         id: 76,
-        name: "Actions",
         album_id: 25,
+        name: "Ooh Laa",
+        trackNumber: 1,
+      },
+      77: {
+        id: 77,
+        album_id: 25,
+        name: "Actions",
+        trackNumber: 2,
+      },
+      78: {
+        id: 78,
+        album_id: 25,
+        name: "I Do",
+
+        trackNumber: 3,
+      },
+      79: {
+        id: 79,
+        album_id: 25,
+        name: "One Life",
+        trackNumber: 4,
+      },
+      80: {
+        id: 80,
+        album_id: 25,
+        name: "Wild (with Gary Clark Jr.)",
+        trackNumber: 5,
+      }
     },
     ui: {
       loading: true/false,
