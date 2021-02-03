@@ -37,6 +37,5 @@ column name | data type | details
 <code>id</code> | integer | not null, primary key
 <code>name</code> | string | not null, unique
 <code>album_id</code> | integer | not null, indexed, foreign key
-<code>audio</code> | bytea | not null, unique
 * <code>album_id</code> references <code>albums</code>
 * index on <code>album_id</code>
