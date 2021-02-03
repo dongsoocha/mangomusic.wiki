@@ -35,7 +35,8 @@ column name | data type | details
 column name | data type | details
 ----------- | --------- | -------
 <code>id</code> | integer | not null, primary key
-<code>name</code> | string | not null, unique
 <code>album_id</code> | integer | not null, indexed, foreign key
+<code>name</code> | string | not null, unique
+<code>track_number</code> | integer | not null
 * <code>album_id</code> references <code>albums</code>
 * index on <code>album_id</code>
