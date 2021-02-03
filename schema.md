@@ -15,6 +15,7 @@ column name | data type | details
 column name | data type | details
 ----------- | --------- | -------
 <code>id</code> | integer | not null, primary key
+<code>name</code> | string | not null
 <code>description</code> | text | not null
 
 
