@@ -15,12 +15,12 @@
       65: {
         id: 65,
         name: "Paty Kerry",
-        description: "She’s the dream girl. The free spirit. The candy-coated pin-up and the well of inner strength. She’s a little Disney, a little Betty Boop. But she’s also an avatar for the modern female pop star in a post-Madonna world—the liberated woman who kicks open doors without knocking."
+        description: "She’s the dream girl. The free spirit. The candy-coated pin-up and the well of inner strength. She’s a little Disney, a little Betty Boop. But she’s also an avatar for the modern female pop star in a post-Madonna world—the liberated woman who kicks open doors without knocking.",
       },
       68: {
         id: 68,
         name: "Lohn Jegend",
-        description: "Magnetic, passionate and disarmingly suave, John Legend’s music is a reflection of the artist himself, whose radiant charisma has lit up the ’00s entertainment landscape. Legend is the first African-American EGOT winner, netting an Emmy, GRAMMYⓇ, Oscar, and Tony award"
+        description: "Magnetic, passionate and disarmingly suave, John Legend’s music is a reflection of the artist himself, whose radiant charisma has lit up the ’00s entertainment landscape. Legend is the first African-American EGOT winner, netting an Emmy, GRAMMYⓇ, Oscar, and Tony award",
       }
     },
     albums: {
