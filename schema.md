@@ -27,7 +27,7 @@ column name | data type | details
 <code>id</code> | integer | not null, primary key
 <code>artist_id</code> | integer | not null, indexed, foreign key
 <code>album_name</code> | string | not null
-<code>recording_date</code> | integer | not null
+<code>release_date</code> | string | not null
 <code>misc_info</code> | text | not null
 <code>created_at</code> | datetime | not null
 <code>updated_at</code> | datetime | not null
