@@ -28,8 +28,6 @@ column name | data type | details
 <code>artist_id</code> | integer | not null, indexed, foreign key
 <code>album_name</code> | string | not null
 <code>release_date</code> | string | not null
-<code>created_at</code> | datetime | not null
-<code>updated_at</code> | datetime | not null
 * <code>artist_id</code> references <code>artists</code>
 * index on <code>artist_id</code>
 
@@ -40,7 +38,5 @@ column name | data type | details
 <code>name</code> | string | not null, unique
 <code>album_id</code> | integer | not null, indexed, foreign key
 <code>audio</code> | bytea | not null, unique
-<code>created_at</code> | datetime | not null
-<code>updated_at</code> | datetime | not null
 * <code>album_id</code> references <code>albums</code>
 * index on <code>album_id</code>
