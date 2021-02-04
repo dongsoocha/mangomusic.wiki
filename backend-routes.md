@@ -1,19 +1,19 @@
 ## HTML
 * `GET /` `StaticPagesController#root`
 # API Endpoints
-users
+### `users`
 * `GET /api/users` - returns homepage, with artists and albums
 * `POST /api/users` - sign up
 
-**session**
+### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
-**artists**
+### `artists`
 * `GET /api/artists/:id` - returns artist page
 
-**albums**
+### `albums`
 * `GET /api/albums/:id` - returns album page
 
-**songs** 
+### `songs`
 * `GET /api/albums/:album_id/songs/:id` - returns songs page
