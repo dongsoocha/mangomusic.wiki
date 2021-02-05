@@ -16,4 +16,8 @@
 * `GET /api/albums/:id` - returns album page
 
 ### `songs`
-* `GET /api/albums/:album_id/songs/:id` - returns songs page
+* `GET /api/songs/:id` - returns songs page
+
+### `playlists`
+* `POST /api/playlists` - create new playlist
+* `GET /api/playlists/:id` - returns playlist page
