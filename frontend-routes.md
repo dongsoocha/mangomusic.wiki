@@ -1,1 +1,17 @@
-#todo
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/artists/:id`
+  * `ArtistShow`
+* `/albums/:id`
+  * `AlbumShow`
+* `/songs/:id`
+  * `SongShow`
+* `/playlists`
+  * `PlaylistIndex`
+    * `PlaylistIndexItem`
+* `/playlists/:id`
+  * `PlaylistForm`
