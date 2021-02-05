@@ -39,32 +39,32 @@
     songs: {
       76: {
         id: 76,
-        album_id: 25,
+        albumId: 25,
         name: "Ooh Laa",
         trackNumber: 1,
       },
       77: {
         id: 77,
-        album_id: 25,
+        albumId: 25,
         name: "Actions",
         trackNumber: 2,
       },
       78: {
         id: 78,
-        album_id: 25,
+        albumId: 25,
         name: "I Do",
 
         trackNumber: 3,
       },
       79: {
         id: 79,
-        album_id: 25,
+        albumId: 25,
         name: "One Life",
         trackNumber: 4,
       },
       80: {
         id: 80,
-        album_id: 25,
+        albumId: 25,
         name: "Wild (with Gary Clark Jr.)",
         trackNumber: 5,
       }
