@@ -47,10 +47,19 @@ column name | data type | details
 <code>id</code> | integer | not null, primary key
 <code>name</code> | string | not null, indexed
 <code>user_id</code> | integer | not null, indexed, foreign key
-<code>song_id</code> | integer | not null, indexed, foreign key
+
 * `user_id` and `name` must be unique combination
-* index on `name`, `user_id`, and `song_id`
+* index on `name`
+* index on `user_id`
 * `user_id` references `users`
+
+## `playlist_songs`
+column name | data type | details
+----------- | --------- | -------
+<code>id</code> | integer | not null, primary key
+`playlist_id` | integer | not null, foreign key
+<code>song_id</code> | integer | not null, indexed, foreign key
+* `playlist_id` references `playlists`
 * `song_id` references `songs`
 
 
