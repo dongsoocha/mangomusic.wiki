@@ -8,6 +8,8 @@
   * `ArtistShow`
 * `/albums/:id`
   * `AlbumShow`
+    * `SongsIndex`
+      * `SongsIndexItem`
 * `/songs/:id`
   * `SongShow`
 * `/playlists`
