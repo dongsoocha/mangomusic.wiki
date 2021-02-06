@@ -17,5 +17,6 @@
   * `PlaylistIndex`
     * `PlaylistIndexItem`
 * `/playlists/:id`
-  * `SongsIndex`
-    * `SongsIndexItem`
+  * `PlaylistShow`
+    * `SongsIndex`
+      * `SongsIndexItem`
