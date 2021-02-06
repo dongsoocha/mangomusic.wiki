@@ -69,6 +69,20 @@
         trackNumber: 5,
       }
     },
+    playlists: {
+      5: {
+        id: 5,
+        name: "Chill",
+        user_id: 1,
+        song_id: 79,
+      },
+      6 {
+        id: 6,
+        name: "Chill",
+        user_id: 1,
+        song_id: 77,
+      }
+    },
     ui: {
       loading: true/false,
       modal: true/false
