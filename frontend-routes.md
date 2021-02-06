@@ -13,7 +13,9 @@
 * `/songs/:id`
   * `SongShow`
 * `/playlists`
+  * `PlaylistForm`
   * `PlaylistIndex`
     * `PlaylistIndexItem`
 * `/playlists/:id`
-  * `PlaylistForm`
+  * `SongsIndex`
+    * `SongsIndexItem`
