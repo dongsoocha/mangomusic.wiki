@@ -73,14 +73,14 @@
       5: {
         id: 5,
         name: "Chill",
-        user_id: 1,
-        song_id: 79,
+        userId: 1,
+        songId: 79,
       },
       6 {
         id: 6,
         name: "Chill",
-        user_id: 1,
-        song_id: 77,
+        userId: 1,
+        songId: 77,
       }
     },
     ui: {
