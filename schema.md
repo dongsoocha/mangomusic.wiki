@@ -40,3 +40,17 @@ column name | data type | details
 <code>track_number</code> | integer | not null
 * <code>album_id</code> references <code>albums</code>
 * index on <code>album_id</code>
+
+## <code>playlists</code>
+column name | data type | details
+----------- | --------- | -------
+<code>id</code> | integer | not null, primary key
+<code>name</code> | string | not null, indexed
+<code>user_id</code> | integer | not null, indexed, foreign key
+<code>song_id</code> | integer | not null, indexed, foreign key
+* `user_id` and `name` must be unique combination
+* index on `name`, `user_id`, and `song_id`
+* `user_id` references `users`
+* `song_id` references `songs`
+
+
