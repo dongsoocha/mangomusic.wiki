@@ -74,13 +74,23 @@
         id: 5,
         name: "Chill",
         userId: 1,
-        songId: 79,
       },
       6 {
         id: 6,
-        name: "Chill",
-        userId: 1,
-        songId: 77,
+        name: "Driving",
+        userId: 1
+      }
+    },
+    playlistSongs: {
+      27: {
+        id: 27,
+        playlist_id: 5,
+        song_id: 79,
+      },
+      34: {
+        id: 34,
+        playlist_id: 5,
+        song_id: 80,
       }
     },
     ui: {
