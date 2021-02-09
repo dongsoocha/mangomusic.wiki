@@ -2,8 +2,10 @@
   * `Splash`
 * `/login`
   * `SessionForm`
+    * `signinFormContainer`
 * `/signup`
   * `SessionForm`
+    * `signupFormContainer`
 * `/artists/:id`
   * `ArtistShow`
 * `/albums/:id`
