@@ -2,7 +2,7 @@
   * `Splash`
 * `/login`
   * `SessionForm`
-    * `signinFormContainer`
+    * `loginFormContainer`
 * `/signup`
   * `SessionForm`
     * `signupFormContainer`
