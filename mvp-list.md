@@ -2,7 +2,7 @@ Mango Music, an Apple Music Clone, is a music listening application that allows 
 
 ## 1. Hosting on Heroku
 
-## 2. New account creation, login(2 days)
+## 2. New account creation, login(2 days) *finished 2/11/21
 * Users can register, sign in, sign out
 * Base functionality when not signed in, with a closable modal prompting sign in
 * Demo login usable
