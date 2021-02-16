@@ -7,18 +7,19 @@ Mango Music, an Apple Music Clone, is a music listening application that allows 
 * Base functionality when not signed in, with a closable modal prompting sign in
 * Demo login usable
 
-## 3. Album/ artist pages (3 days)
-* Display album/artist information
-* For artist, featured albums, and for albums, list of songs included
+## 3. Artist/ album/ song pages, simple player (3 days)
+* Display album/song information
+* Artist show page shows information and associated albums
+* For browse and for albums, list the songs included
 * Content should be playable
 
-## 4. Search albums, artists, songs (3 days)
-* Implement search by all 3
+## 4. Playlists, search by songs/albums/artist (2 days)
+* Allow user to add/ remove songs to own playlist, becomes new type of data
+* Implement search by album/artist/ or song
 * Allow for multiple types of searches to be performed at once *(Fireflies Owl City)
 
-## 5. Playlists (1 day)
-* Allow user to add/ remove songs to own playlist, becomes new type of data
-* Perhaps implement sharable/private?
+## 5. Advanced player functionality (3 days)
+* Skip/back/shuffle/repeat functions included
 
 ## 6. Implement searching by playlist and following
 * Allow users to see other playlists and following 
