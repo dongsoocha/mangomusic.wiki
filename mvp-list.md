@@ -21,9 +21,12 @@ Mango Music, an Apple Music Clone, is a music listening application that allows 
 ## 5. Advanced player functionality (3 days)
 * Skip/back/shuffle/repeat functions included
 
-## 6. Implement searching by playlist and following
+## 6. Add user library
+* User can add songs to library, and delete from library
+
+## 7. Implement searching by playlist and following
 * Allow users to see other playlists and following 
 
-## 7. Production README
+## 8. Production README
 
 
